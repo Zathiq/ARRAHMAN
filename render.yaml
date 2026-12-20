@@ -1,0 +1,30 @@
+# Render Blueprint – creates the web service with a persistent disk.
+# Render dashboard → New → Blueprint → pick this repository.
+services:
+  - type: web
+    name: arrahman-website
+    runtime: node
+    region: singapore          # closest Render region to India
+    plan: starter              # a persistent disk needs a paid plan
+    buildCommand: npm install  # no dependencies; kept so Render's Node build runs cleanly
+    startCommand: node server.js
+    healthCheckPath: /api/health
+    envVars:
+      - key: HOST
+        value: 0.0.0.0
+      - key: DATA_DIR            # content, enquiries, backups, admin login
+        value: /var/data
+      - key: UPLOADS_DIR         # images and videos uploaded in the CMS
+        value: /var/data/uploads
+      - key: COOKIE_SECURE
+        value: "1"
+      - key: TRUST_PROXY
+        value: "1"
+      - key: ADMIN_USER
+        value: admin
+      - key: ADMIN_PASSWORD      # you type this in when creating the Blueprint; used only on the very first start
+        sync: false
+    disk:
+      name: data
+      mountPath: /var/data
+      sizeGB: 5

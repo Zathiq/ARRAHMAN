@@ -1,0 +1,6 @@
+AR-RAHMAN CMS – first login
+
+username: admin
+password: N2Bd1MjY8Yph
+
+Sign in at /admin, change the password under Account, then delete this file.

@@ -1,0 +1,13 @@
+{
+  "name": "arrahman-website",
+  "version": "1.0.0",
+  "private": true,
+  "description": "AR-Rahman Haj Services website with built-in CMS",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

@@ -1,0 +1,1436 @@
+{
+  "settings": {
+    "company": "AR-RAHMAN HAJ SERVICES (P) LTD.",
+    "phone": "+91 99657 44360",
+    "phone2": "+91 99426 67003",
+    "landline": "044-2538 0022",
+    "whatsapp": "+91 93607 64708",
+    "email": "info@arrahmanhajservice.com",
+    "address": "No. 245, Angappa Naicken Street, Opp. Eidgah Masjid, Mannady, Chennai – 600001",
+    "hours": "Monday – Saturday, 10:00 am – 7:00 pm",
+    "mapQuery": "Angappa Naicken Street, Mannady, Chennai 600001",
+    "announcement": {
+      "enabled": true,
+      "text": "Hajj 2027 registrations are open – limited seats in every category.",
+      "linkText": "View Hajj packages",
+      "link": "#/hajj"
+    },
+    "hero": {
+      "eyebrow": "Hajj · Umrah · Ziyarah — Since 1993",
+      "title": "A Sacred Journey Deserves",
+      "titleAccent": "Thoughtful Care.",
+      "text": "From your visa to your final tawaf, our team takes care of every detail – flights, hotels near the Haram, home-style food and guidance by Islamic scholars – so your heart stays on worship.",
+      "image": "https://images.unsplash.com/photo-1713239060784-e6ed820a0715?auto=format&fit=crop&w=2200&q=78"
+    },
+    "stats": [
+      {
+        "value": 1993,
+        "suffix": "",
+        "label": "Serving pilgrims since"
+      },
+      {
+        "value": 33,
+        "suffix": "+",
+        "label": "Years of experience"
+      },
+      {
+        "value": 10000,
+        "suffix": "+",
+        "label": "Pilgrims guided"
+      },
+      {
+        "value": 5,
+        "suffix": "",
+        "label": "Offices across India"
+      }
+    ],
+    "branches": [
+      {
+        "name": "Chennai (Head office)",
+        "address": "No. 245, Angappa Naicken Street, Opp. Eidgah Masjid, Mannady, Chennai – 600001",
+        "phone": "044-2538 0022"
+      },
+      {
+        "name": "Aranthangi",
+        "address": "No. 35, Gandhi Park Road, Aranthangi – 614616",
+        "phone": "04371-223155 · 99426 67003"
+      },
+      {
+        "name": "Coimbatore",
+        "address": "8/268, Ameen Complex, Saradha Mill Road, Podanur – 641023",
+        "phone": "99445 43855 · 94860 94936"
+      },
+      {
+        "name": "Mumbai",
+        "address": "95/174, Kamla Nehru Nagar, Dharavi, Mumbai – 400017",
+        "phone": "98670 61546 · 92215 31055"
+      },
+      {
+        "name": "New Delhi",
+        "address": "A-225/1, Shaheen Bagh, New Delhi",
+        "phone": "96500 63555"
+      }
+    ],
+    "social": {
+      "facebook": "",
+      "instagram": "",
+      "youtube": ""
+    },
+    "languages": {
+      "ta": true,
+      "hi": true
+    }
+  },
+  "umrah": {
+    "title": "Umrah packages",
+    "intro": "Fourteen days in the holy cities – flights, visa, hotels near the Haram, home-style meals and guided ziyarah, all arranged.",
+    "days": 14,
+    "makkahNights": 9,
+    "madinahNights": 4,
+    "departure": "Chennai",
+    "batches": [
+      "January 2027",
+      "February 2027"
+    ],
+    "tiers": [
+      {
+        "id": "economy",
+        "name": "Economy",
+        "visible": true,
+        "popular": false,
+        "tagline": "Every essential, thoughtfully arranged.",
+        "image": "https://images.unsplash.com/photo-1633546707050-88e2b545831c?auto=format&fit=crop&w=1400&q=76",
+        "makkahHotel": "Bessan Golden or Emaar Al Khair",
+        "makkahDistance": "~600 m from the Haram",
+        "madinahHotel": "Bustan Diamond",
+        "madinahDistance": "~150 m from Masjid an-Nabawi",
+        "prices": {
+          "quad": 110000,
+          "triple": 118000,
+          "double": 125000
+        },
+        "inclusions": [
+          "Return flights, visa & insurance",
+          "3 South Indian meals daily",
+          "Makkah, Madinah & Badr ziyarah",
+          "Daily bayan by our Alim",
+          "5L Zamzam & travel kit"
+        ]
+      },
+      {
+        "id": "deluxe",
+        "name": "Deluxe",
+        "visible": true,
+        "popular": true,
+        "tagline": "Closer to the Haram, more comfort for families.",
+        "image": "https://images.unsplash.com/photo-1720549973451-018d3623b55a?auto=format&fit=crop&w=1400&q=76",
+        "makkahHotel": "Diyafa Mubarak or Areej Al Wafa",
+        "makkahDistance": "~300 m from the Haram",
+        "madinahHotel": "Bustan Diamond",
+        "madinahDistance": "~150 m from Masjid an-Nabawi",
+        "prices": {
+          "quad": 125000,
+          "triple": 135000,
+          "double": 150000
+        },
+        "inclusions": [
+          "Return flights, visa & insurance",
+          "3 South Indian meals daily",
+          "Makkah, Madinah & Badr ziyarah",
+          "Daily bayan by our Alim",
+          "5L Zamzam & travel kit"
+        ]
+      },
+      {
+        "id": "premium",
+        "name": "Premium",
+        "visible": true,
+        "popular": false,
+        "tagline": "Steps from the Haram in Clock Tower hotels.",
+        "image": "https://images.unsplash.com/photo-1580418827493-f2b22c0a76cb?auto=format&fit=crop&w=1400&q=76",
+        "makkahHotel": "Makkah Towers, Mövenpick or Pullman ZamZam",
+        "makkahDistance": "Adjacent to the Haram",
+        "madinahHotel": "Bustan Diamond",
+        "madinahDistance": "~150 m from Masjid an-Nabawi",
+        "prices": {
+          "quad": 165000,
+          "triple": 185000,
+          "double": 225000
+        },
+        "inclusions": [
+          "Return flights, visa & insurance",
+          "3 South Indian meals daily",
+          "Makkah, Madinah & Badr ziyarah",
+          "Daily bayan by our Alim",
+          "5L Zamzam & travel kit"
+        ]
+      }
+    ],
+    "exclusions": [
+      "Optional Taif ziyarah",
+      "Personal expenses, shopping and room service",
+      "Excess baggage"
+    ],
+    "notes": [
+      "Passport valid for at least 6 months, with photos on a white background.",
+      "Rawdah entry is regulated by Saudi authorities and depends on permit availability.",
+      "Hotels, flights and final prices are confirmed in your written quotation."
+    ]
+  },
+  "hajj": {
+    "title": "Hajj 2027",
+    "intro": "Three Hajj 2027 categories departing from Chennai and Cochin, guided by our scholars from Mina to Madinah.",
+    "note": "Fares are as announced for Hajj 2027 and exclude applicable taxes. Seats depend on Hajj quota allocation and are confirmed in writing at booking.",
+    "packages": [
+      {
+        "id": "hajj-deluxe",
+        "name": "Deluxe",
+        "visible": true,
+        "featured": false,
+        "price": 625000,
+        "priceNote": "+ taxes",
+        "dates": "08 May – 12 Jun 2027",
+        "days": 33,
+        "departure": "Chennai & Cochin",
+        "makkah": "Barakah Mawaddah or similar",
+        "madinah": "Ziwar Al Hareeb or similar",
+        "mina": "Zone 5 · Category C",
+        "image": "https://images.unsplash.com/photo-1591004272853-1462c050dca8?auto=format&fit=crop&w=1400&q=76",
+        "features": [
+          "Guaranteed Hajj visa",
+          "A/C seat-by-seat bus",
+          "Buffet meals & laundry",
+          "Guided ziyarat"
+        ]
+      },
+      {
+        "id": "hajj-premium",
+        "name": "Premium",
+        "visible": true,
+        "featured": true,
+        "price": 795000,
+        "priceNote": "+ taxes",
+        "dates": "20 Apr – 22 May 2027",
+        "days": 33,
+        "departure": "Chennai & Cochin",
+        "makkah": "Makkah Tower (Clock Tower)",
+        "madinah": "Gulnar Taiba or similar",
+        "mina": "Zone 2 · Category A & B",
+        "image": "https://images.unsplash.com/photo-1580418827493-f2b22c0a76cb?auto=format&fit=crop&w=1400&q=76",
+        "features": [
+          "Guaranteed Hajj visa",
+          "A/C seat-by-seat bus",
+          "Buffet meals & laundry",
+          "Guided ziyarat"
+        ]
+      },
+      {
+        "id": "hajj-vip",
+        "name": "VIP",
+        "visible": true,
+        "featured": false,
+        "price": 849000,
+        "priceNote": "+ taxes",
+        "dates": "20 Apr – 22 May 2027",
+        "days": 33,
+        "departure": "Chennai & Cochin",
+        "makkah": "Makkah Hotel (Clock Tower complex)",
+        "madinah": "Gulnar Taiba or similar",
+        "mina": "Zone 2 · Category A & B",
+        "image": "https://images.unsplash.com/photo-1720549973451-018d3623b55a?auto=format&fit=crop&w=1400&q=76",
+        "features": [
+          "Guaranteed Hajj visa",
+          "A/C seat-by-seat bus",
+          "Buffet meals & laundry",
+          "Guided ziyarat"
+        ]
+      }
+    ]
+  },
+  "builder": {
+    "enabled": true,
+    "visa": 13000,
+    "serviceFee": 10000,
+    "childFlightPct": 0.75,
+    "infantFlightPct": 0.1,
+    "childHotelPct": 0.5,
+    "roundTo": 100,
+    "disclaimer": "Estimate only – final prices are confirmed by our team in writing.",
+    "nights": {
+      "makkahMin": 4,
+      "makkahMax": 15,
+      "makkahDefault": 9,
+      "madinahMin": 2,
+      "madinahMax": 8,
+      "madinahDefault": 4
+    },
+    "months": [
+      "January 2027",
+      "February 2027",
+      "March 2027",
+      "April 2027",
+      "October 2027",
+      "November 2027",
+      "December 2027"
+    ],
+    "seasons": [
+      {
+        "id": "regular",
+        "name": "Regular season",
+        "hint": "January – February, outside holidays",
+        "hotelFactor": 1,
+        "flightFactor": 1
+      },
+      {
+        "id": "holidays",
+        "name": "December / school holidays",
+        "hint": "Flights cost more",
+        "hotelFactor": 1,
+        "flightFactor": 1.2
+      },
+      {
+        "id": "ramadan",
+        "name": "Ramadan – last 10 days",
+        "hint": "Peak season",
+        "hotelFactor": 2,
+        "flightFactor": 1.4
+      },
+      {
+        "id": "off",
+        "name": "Off-season",
+        "hint": "Lower rates",
+        "hotelFactor": 0.9,
+        "flightFactor": 0.9
+      }
+    ],
+    "cities": [
+      {
+        "id": "chennai",
+        "name": "Chennai",
+        "connecting": 38000,
+        "direct": null,
+        "enabled": true
+      },
+      {
+        "id": "trichy",
+        "name": "Tiruchirappalli",
+        "connecting": 39000,
+        "direct": null,
+        "enabled": true
+      },
+      {
+        "id": "coimbatore",
+        "name": "Coimbatore",
+        "connecting": 39000,
+        "direct": null,
+        "enabled": true
+      },
+      {
+        "id": "madurai",
+        "name": "Madurai",
+        "connecting": 40000,
+        "direct": null,
+        "enabled": true
+      },
+      {
+        "id": "bengaluru",
+        "name": "Bengaluru",
+        "connecting": 40000,
+        "direct": 48000,
+        "enabled": true
+      },
+      {
+        "id": "kochi",
+        "name": "Kochi",
+        "connecting": 36000,
+        "direct": 45000,
+        "enabled": true
+      },
+      {
+        "id": "trivandrum",
+        "name": "Thiruvananthapuram",
+        "connecting": 38000,
+        "direct": 47000,
+        "enabled": true
+      },
+      {
+        "id": "own",
+        "name": "Own flight (land only)",
+        "connecting": 0,
+        "direct": null,
+        "enabled": true
+      }
+    ],
+    "makkahHotels": [
+      {
+        "id": "economy",
+        "name": "Economy",
+        "hotel": "Bessan Golden or similar",
+        "distance": "~600 m",
+        "enabled": true,
+        "image": "https://images.unsplash.com/photo-1633546707050-88e2b545831c?auto=format&fit=crop&w=900&q=74",
+        "rates": {
+          "quad": 1200,
+          "triple": 1500,
+          "double": 2200
+        }
+      },
+      {
+        "id": "deluxe",
+        "name": "Deluxe",
+        "hotel": "Diyafa Mubarak or similar",
+        "distance": "~300 m",
+        "enabled": true,
+        "image": "https://images.unsplash.com/photo-1720549973451-018d3623b55a?auto=format&fit=crop&w=900&q=74",
+        "rates": {
+          "quad": 2200,
+          "triple": 2800,
+          "double": 4000
+        }
+      },
+      {
+        "id": "premium",
+        "name": "Premium",
+        "hotel": "Clock Tower hotels",
+        "distance": "Adjacent",
+        "enabled": true,
+        "image": "https://images.unsplash.com/photo-1580418827493-f2b22c0a76cb?auto=format&fit=crop&w=900&q=74",
+        "rates": {
+          "quad": 4500,
+          "triple": 5800,
+          "double": 8500
+        }
+      }
+    ],
+    "madinahHotels": [
+      {
+        "id": "standard",
+        "name": "Standard",
+        "hotel": "Bustan Diamond",
+        "distance": "~150 m",
+        "enabled": true,
+        "image": "https://images.unsplash.com/photo-1724191078796-8a997b989f43?auto=format&fit=crop&w=900&q=74",
+        "rates": {
+          "quad": 1500,
+          "triple": 1900,
+          "double": 2700
+        }
+      },
+      {
+        "id": "premium",
+        "name": "Premium",
+        "hotel": "5-star, next to the Haram",
+        "distance": "Adjacent",
+        "enabled": true,
+        "image": "https://images.unsplash.com/photo-1646424857576-2a66db82a65c?auto=format&fit=crop&w=900&q=74",
+        "rates": {
+          "quad": 3500,
+          "triple": 4500,
+          "double": 6500
+        }
+      }
+    ],
+    "vehicles": [
+      {
+        "id": "shared",
+        "name": "Shared bus",
+        "capacity": 50,
+        "perPerson": true
+      },
+      {
+        "id": "sedan",
+        "name": "Sedan",
+        "capacity": 4,
+        "perPerson": false
+      },
+      {
+        "id": "gmc",
+        "name": "GMC / SUV",
+        "capacity": 7,
+        "perPerson": false
+      },
+      {
+        "id": "h1",
+        "name": "Hyundai H1",
+        "capacity": 10,
+        "perPerson": false
+      },
+      {
+        "id": "hiace",
+        "name": "Toyota Hiace",
+        "capacity": 12,
+        "perPerson": false
+      },
+      {
+        "id": "coaster",
+        "name": "Coaster",
+        "capacity": 25,
+        "perPerson": false
+      },
+      {
+        "id": "train",
+        "name": "Haramain train",
+        "capacity": 50,
+        "perPerson": true
+      }
+    ],
+    "legs": [
+      {
+        "id": "arrival",
+        "type": "required",
+        "name": "Jeddah Airport → Makkah",
+        "prices": {
+          "shared": 1200,
+          "sedan": 6500,
+          "gmc": 10500,
+          "h1": 11000,
+          "hiace": 12500,
+          "coaster": 22000,
+          "train": null
+        }
+      },
+      {
+        "id": "intercity",
+        "type": "required",
+        "name": "Makkah → Madinah",
+        "prices": {
+          "shared": 2000,
+          "sedan": 13500,
+          "gmc": 19000,
+          "h1": 20000,
+          "hiace": 23000,
+          "coaster": 38000,
+          "train": 5500
+        }
+      },
+      {
+        "id": "return-madinah",
+        "type": "return",
+        "name": "Madinah hotel → Madinah Airport",
+        "prices": {
+          "shared": 600,
+          "sedan": 3000,
+          "gmc": 4500,
+          "h1": 5000,
+          "hiace": 5500,
+          "coaster": 9000,
+          "train": null
+        }
+      },
+      {
+        "id": "return-jeddah",
+        "type": "return",
+        "name": "Madinah hotel → Jeddah Airport",
+        "prices": {
+          "shared": 2200,
+          "sedan": 14500,
+          "gmc": 20000,
+          "h1": 21000,
+          "hiace": 24000,
+          "coaster": 40000,
+          "train": null
+        }
+      }
+    ],
+    "ziyarah": [
+      {
+        "id": "makkah",
+        "name": "Makkah ziyarah",
+        "desc": "Half day · Thawr, Arafat, Mina, Hira, Masjid Aisha, Ji’ranah",
+        "image": "https://www.arrahmanhajservice.com/extraimages/12.jpg",
+        "prices": {
+          "shared": 800,
+          "sedan": 5000,
+          "gmc": 7500,
+          "h1": 8500,
+          "hiace": null,
+          "coaster": null,
+          "train": null
+        }
+      },
+      {
+        "id": "madinah",
+        "name": "Madinah ziyarah",
+        "desc": "Half day · Quba, Qiblatain, Uhud, Khandaq, date farm",
+        "image": "https://images.unsplash.com/photo-1591604129939-f1efa4d9f7fa?auto=format&fit=crop&w=900&q=74",
+        "prices": {
+          "shared": 800,
+          "sedan": 4500,
+          "gmc": 6500,
+          "h1": 7500,
+          "hiace": null,
+          "coaster": null,
+          "train": null
+        }
+      },
+      {
+        "id": "taif",
+        "name": "Taif ziyarah",
+        "desc": "Full day · optional excursion to the mountain city",
+        "image": "https://www.arrahmanhajservice.com/extraimages/6.jpg",
+        "prices": {
+          "shared": 2500,
+          "sedan": 11000,
+          "gmc": 16000,
+          "h1": 18000,
+          "hiace": null,
+          "coaster": null,
+          "train": null
+        }
+      }
+    ],
+    "meals": [
+      {
+        "id": "none",
+        "name": "No meals",
+        "desc": "Room only",
+        "pricePerDay": 0
+      },
+      {
+        "id": "breakfast",
+        "name": "Breakfast",
+        "desc": "Hotel breakfast",
+        "pricePerDay": 300
+      },
+      {
+        "id": "full",
+        "name": "3 South Indian meals",
+        "desc": "Breakfast, lunch & dinner by Tamil cooks",
+        "pricePerDay": 850
+      }
+    ],
+    "extras": [
+      {
+        "id": "kit",
+        "name": "Travel kit",
+        "desc": "Bags, Dua book and 5L Zamzam",
+        "price": 2000,
+        "unit": "person"
+      },
+      {
+        "id": "laundry",
+        "name": "Laundry",
+        "desc": "For the full stay",
+        "price": 2500,
+        "unit": "person"
+      },
+      {
+        "id": "wc-airport",
+        "name": "Airport wheelchair assistance",
+        "desc": "Departure and arrival",
+        "price": 2000,
+        "unit": "booking"
+      },
+      {
+        "id": "wc-tawaf",
+        "name": "Wheelchair & pusher for Tawaf and Sa’i",
+        "desc": "Per Umrah session",
+        "price": 5000,
+        "unit": "booking"
+      },
+      {
+        "id": "ihram",
+        "name": "Ihram kit",
+        "desc": "Two pieces with belt",
+        "price": 1200,
+        "unit": "booking"
+      },
+      {
+        "id": "abaya",
+        "name": "Abaya & Makkana",
+        "desc": "For women pilgrims",
+        "price": 1500,
+        "unit": "booking"
+      },
+      {
+        "id": "rawdah",
+        "name": "Rawdah permit assistance",
+        "desc": "Booking help via Nusuk",
+        "price": 0,
+        "unit": "booking"
+      }
+    ]
+  },
+  "home": {
+    "features": [
+      {
+        "title": "Guidance by Alims",
+        "text": "Every group travels with an Islamic scholar, with a daily bayan so each ritual is performed with understanding.",
+        "image": "https://www.arrahmanhajservice.com/extraimages/guidence.jpg"
+      },
+      {
+        "title": "A taste of home",
+        "text": "Experienced Tamil cooks prepare North and South Indian meals, with the menu shared before you travel.",
+        "image": "https://www.arrahmanhajservice.com/extraimages/indianfood.jpg"
+      },
+      {
+        "title": "Hotels near the Haram",
+        "text": "Carefully chosen hotels in Makkah and Madinah, from comfortable stays to Clock Tower rooms.",
+        "image": "https://www.arrahmanhajservice.com/extraimages/accommodation.jpg"
+      }
+    ],
+    "highlights": [
+      {
+        "icon": "heart",
+        "title": "Care for elders",
+        "text": "Wheelchair support for tawaf and sa’i"
+      },
+      {
+        "icon": "bus",
+        "title": "A/C coaches",
+        "text": "For every transfer and ziyarah"
+      },
+      {
+        "icon": "users",
+        "title": "On-ground team",
+        "text": "Arabic-speaking staff in Makkah & Madinah"
+      },
+      {
+        "icon": "gift",
+        "title": "Thoughtful extras",
+        "text": "5L Zamzam, laundry and a travel kit"
+      }
+    ],
+    "journey": [
+      {
+        "title": "Before you travel",
+        "text": "We prepare your visa, flights and documents, share the food menu and brief you on every ritual before departure.",
+        "image": "https://www.arrahmanhajservice.com/extraimages/airline-travel.jpg"
+      },
+      {
+        "title": "In the holy cities",
+        "text": "Our Alim and on-ground team guide your Umrah, ziyarah in Makkah and Madinah, and the Rawdah visit.",
+        "image": "https://www.arrahmanhajservice.com/extraimages/13.jpg"
+      },
+      {
+        "title": "Returning home",
+        "text": "We bring you home with 5L of Zamzam, cherished memories and our support even after you land.",
+        "image": "https://images.unsplash.com/photo-1591604129939-f1efa4d9f7fa?auto=format&fit=crop&w=1200&q=76"
+      }
+    ],
+    "gallery": [
+      {
+        "image": "https://www.arrahmanhajservice.com/extraimages/13.jpg",
+        "caption": "Our group at Masjid al-Haram"
+      },
+      {
+        "image": "https://www.arrahmanhajservice.com/extraimages/12.jpg",
+        "caption": "Ziyarah at Jabal al-Nour"
+      },
+      {
+        "image": "https://www.arrahmanhajservice.com/extraimages/14.jpg",
+        "caption": "Umrah group, Makkah"
+      },
+      {
+        "image": "https://www.arrahmanhajservice.com/extraimages/5.jpg",
+        "caption": "Ziyarah tour"
+      },
+      {
+        "image": "https://www.arrahmanhajservice.com/extraimages/9.jpg",
+        "caption": "Pre-departure briefing"
+      },
+      {
+        "image": "https://www.arrahmanhajservice.com/extraimages/4.jpg",
+        "caption": "Date farm, Madinah"
+      },
+      {
+        "image": "https://www.arrahmanhajservice.com/images/gallery/M1%20(9).jpg",
+        "caption": "Ziyarah in Madinah"
+      },
+      {
+        "image": "https://www.arrahmanhajservice.com/images/gallery/DSC_0043.jpg",
+        "caption": "Group departure"
+      }
+    ],
+    "testimonials": [
+      {
+        "quote": "The service and co-operation from your colleagues in Jeddah, Madinah and Makkah was excellent. Transport was available punctually at every place, and we were fully satisfied.",
+        "name": "Saadiq Tawfiq",
+        "role": "Umrah pilgrim"
+      }
+    ],
+    "why": {
+      "eyebrow": "Why Umrah",
+      "title": "Why Umrah matters in our life",
+      "intro": "Umrah is a journey of the heart – a chance to stand before the Ka‘bah, seek forgiveness and return home renewed. Here is what the Qur’an and Sunnah tell us about it.",
+      "verseArabic": "وَأَتِمُّوا الْحَجَّ وَالْعُمْرَةَ لِلَّهِ",
+      "verseText": "“And complete the Hajj and Umrah for Allah.”",
+      "verseRef": "Surah Al-Baqarah 2:196",
+      "image": "https://images.unsplash.com/photo-1591604129939-f1efa4d9f7fa?auto=format&fit=crop&w=1400&q=76",
+      "reasons": [
+        {
+          "id": "call",
+          "icon": "kaaba",
+          "title": "Answering Allah’s call",
+          "text": "Umrah is an act of worship that Allah commands us to complete sincerely, for His sake alone.",
+          "source": "Qur’an 2:196"
+        },
+        {
+          "id": "forgiveness",
+          "icon": "heart",
+          "title": "Forgiveness of sins",
+          "text": "The Prophet ﷺ said: “One Umrah to the next is an expiation for what is between them.”",
+          "source": "Sahih al-Bukhari 1773 · Sahih Muslim 1349"
+        },
+        {
+          "id": "poverty",
+          "icon": "gift",
+          "title": "Removes poverty and sins",
+          "text": "The Prophet ﷺ said: “Follow Hajj and Umrah with one another, for they remove poverty and sins as the bellows removes impurity from iron.”",
+          "source": "Jami‘ at-Tirmidhi 810"
+        },
+        {
+          "id": "guests",
+          "icon": "users",
+          "title": "Guests of Allah",
+          "text": "Pilgrims of Hajj and Umrah are the guests of Allah: “He called them and they answered; they asked of Him and He gave them.”",
+          "source": "Sunan Ibn Majah 2893"
+        },
+        {
+          "id": "haram",
+          "icon": "moon",
+          "title": "Prayer in the Haram",
+          "text": "A prayer in Masjid al-Haram is better than a hundred thousand prayers elsewhere – and Umrah lets you pray there day and night.",
+          "source": "Sunan Ibn Majah 1406"
+        },
+        {
+          "id": "ramadan",
+          "icon": "star",
+          "title": "Umrah in Ramadan",
+          "text": "The Prophet ﷺ said that an Umrah performed in Ramadan is equal in reward to Hajj.",
+          "source": "Sahih al-Bukhari 1782 · Sahih Muslim 1256"
+        }
+      ],
+      "note": "References are given for further reading. Please consult our Alim for guidance on the rulings of Umrah."
+    },
+    "videos": {
+      "enabled": true,
+      "eyebrow": "Watch & reflect",
+      "title": "Why should I perform Umrah?",
+      "intro": "Two short videos – one for brothers and one for sisters – on why Umrah matters and how to prepare for it.",
+      "items": [
+        {
+          "id": "brothers",
+          "label": "For brothers",
+          "title": "Umrah – a journey of the heart",
+          "text": "Why Umrah matters and how to prepare before you travel.",
+          "duration": "",
+          "poster": "https://www.arrahmanhajservice.com/extraimages/13.jpg",
+          "url": "",
+          "url_ta": "",
+          "url_hi": ""
+        },
+        {
+          "id": "sisters",
+          "label": "For sisters",
+          "title": "Umrah for sisters",
+          "text": "What every sister should know before Umrah – preparation, ihram and the rituals.",
+          "duration": "",
+          "poster": "https://www.arrahmanhajservice.com/extraimages/14.jpg",
+          "url": "",
+          "url_ta": "",
+          "url_hi": ""
+        }
+      ]
+    }
+  },
+  "about": {
+    "title": "Guiding pilgrims with sincerity",
+    "motto": "எல்லோருக்கும் இலகுவாகட்டும் புனிதப்பயணம்",
+    "mottoEnglish": "May the holy journey be easy for everyone.",
+    "story": [
+      "AR-Rahman Haj Services (P) Ltd. arranges Hajj, Umrah and Ziyarah journeys for families and groups. Since 1993, our team has taken pilgrims to the holy cities of Makkah and Madinah.",
+      "The company carries one of the beautiful names of Allah – Ar-Rahman, the Most Merciful. We take care of visas, flights, hotels, meals, transport and guided ziyarah, with Islamic scholars travelling alongside every group."
+    ],
+    "founder": {
+      "name": "Mawlavi B.M. Ibrahim Qasimi",
+      "role": "Founder & Islamic Scholar"
+    },
+    "services": [
+      {
+        "icon": "kaaba",
+        "title": "Hajj, Umrah & Ziyarah",
+        "text": "Group and family packages at every budget."
+      },
+      {
+        "icon": "plane",
+        "title": "Airline ticketing",
+        "text": "Domestic and international tickets."
+      },
+      {
+        "icon": "globe",
+        "title": "Holiday tours",
+        "text": "Muslim-friendly tours abroad."
+      },
+      {
+        "icon": "doc",
+        "title": "Saudi Wakala stamping",
+        "text": "Medical and visa stamping."
+      },
+      {
+        "icon": "shield",
+        "title": "Visa assistance",
+        "text": "Processing, stamping and visit visas."
+      },
+      {
+        "icon": "book",
+        "title": "Passport assistance",
+        "text": "New passports, renewals and corrections."
+      }
+    ],
+    "image": "https://images.unsplash.com/photo-1591604129939-f1efa4d9f7fa?auto=format&fit=crop&w=2000&q=76"
+  },
+  "faqs": [
+    {
+      "q": "How early should I book my Umrah?",
+      "a": "We recommend booking 6–8 weeks before your preferred batch so that visas, flights and hotels can be confirmed comfortably."
+    },
+    {
+      "q": "Can I customise hotels, transport and ziyarah?",
+      "a": "Yes. Use the package builder to choose your flights, hotels, vehicles and ziyarah and see an estimate instantly. Our team then confirms the final price."
+    },
+    {
+      "q": "Do you help elderly pilgrims?",
+      "a": "Yes – wheelchair support for tawaf and sa’i, airport assistance and private vehicles can all be arranged."
+    },
+    {
+      "q": "What documents do I need?",
+      "a": "A passport valid for at least six months, recent photographs on a white background and ID proof. Our team will guide you through the rest."
+    }
+  ],
+  "translations": {
+    "ta": {
+      "settings.hours": "திங்கள் – சனி, காலை 10:00 – மாலை 7:00",
+      "settings.address": "எண் 245, அங்கப்ப நாயக்கன் தெரு, ஈத்கா மஸ்ஜித் எதிரில், மண்ணடி, சென்னை – 600001",
+      "settings.announcement.text": "ஹஜ் 2027 முன்பதிவு தொடங்கியுள்ளது – ஒவ்வொரு பிரிவிலும் குறைந்த இடங்களே உள்ளன.",
+      "settings.announcement.linkText": "ஹஜ் பேக்கேஜ்களைப் பார்க்க",
+      "settings.hero.eyebrow": "ஹஜ் · உம்ரா · ஸியாரத் — 1993 முதல்",
+      "settings.hero.title": "உங்கள் புனிதப் பயணம்,",
+      "settings.hero.titleAccent": "எங்கள் முழு அக்கறையுடன்.",
+      "settings.hero.text": "விசா முதல் இறுதி தவாஃப் வரை – விமானம், ஹரமுக்கு அருகிலுள்ள ஹோட்டல்கள், வீட்டு உணவு, இஸ்லாமிய அறிஞர்களின் வழிகாட்டல் என அனைத்தையும் நாங்கள் கவனித்துக்கொள்கிறோம்; உங்கள் உள்ளம் இபாதத்தில் மட்டும் நிலைக்கட்டும்.",
+      "settings.stats[0].label": "சேவை தொடங்கிய ஆண்டு",
+      "settings.stats[1].label": "ஆண்டு அனுபவம்",
+      "settings.stats[2].label": "வழிநடத்திய யாத்ரீகர்கள்",
+      "settings.stats[3].label": "இந்தியா முழுவதும் அலுவலகங்கள்",
+      "settings.branches[0].name": "சென்னை (தலைமை அலுவலகம்)",
+      "settings.branches[1].name": "அறந்தாங்கி",
+      "settings.branches[2].name": "கோயம்புத்தூர்",
+      "settings.branches[3].name": "மும்பை",
+      "settings.branches[4].name": "புது தில்லி",
+      "umrah.title": "உம்ரா பேக்கேஜ்கள்",
+      "umrah.intro": "புனித நகரங்களில் பதினான்கு நாட்கள் – விமானம், விசா, ஹரமுக்கு அருகில் ஹோட்டல், வீட்டு உணவு மற்றும் வழிகாட்டலுடன் ஸியாரத் – அனைத்தும் ஏற்பாடு செய்யப்பட்டது.",
+      "umrah.departure": "சென்னை",
+      "umrah.batches": [
+        "ஜனவரி 2027",
+        "பிப்ரவரி 2027"
+      ],
+      "umrah.tiers[economy].name": "எகானமி",
+      "umrah.tiers[economy].tagline": "தேவையான அனைத்தும், கவனமாக ஏற்பாடு.",
+      "umrah.tiers[economy].makkahDistance": "ஹரமிலிருந்து ~600 மீ",
+      "umrah.tiers[economy].madinahDistance": "மஸ்ஜிதுன் நபவியிலிருந்து ~150 மீ",
+      "umrah.tiers[economy].inclusions": [
+        "இருவழி விமானம், விசா & காப்பீடு",
+        "தினமும் 3 வேளை தென்னிந்திய உணவு",
+        "மக்கா, மதீனா & பத்ர் ஸியாரத்",
+        "எங்கள் ஆலிமின் தினசரி பயான்",
+        "5 லி ஜம்ஜம் & பயணப் பை"
+      ],
+      "umrah.tiers[deluxe].name": "டீலக்ஸ்",
+      "umrah.tiers[deluxe].tagline": "ஹரமுக்கு மிக அருகில், குடும்பங்களுக்கு கூடுதல் வசதி.",
+      "umrah.tiers[deluxe].makkahDistance": "ஹரமிலிருந்து ~300 மீ",
+      "umrah.tiers[deluxe].madinahDistance": "மஸ்ஜிதுன் நபவியிலிருந்து ~150 மீ",
+      "umrah.tiers[deluxe].inclusions": [
+        "இருவழி விமானம், விசா & காப்பீடு",
+        "தினமும் 3 வேளை தென்னிந்திய உணவு",
+        "மக்கா, மதீனா & பத்ர் ஸியாரத்",
+        "எங்கள் ஆலிமின் தினசரி பயான்",
+        "5 லி ஜம்ஜம் & பயணப் பை"
+      ],
+      "umrah.tiers[premium].name": "பிரீமியம்",
+      "umrah.tiers[premium].tagline": "கிளாக் டவர் ஹோட்டல்களில் – ஹரமிலிருந்து சில அடிகளில்.",
+      "umrah.tiers[premium].makkahDistance": "ஹரமுக்கு அடுத்து",
+      "umrah.tiers[premium].madinahDistance": "மஸ்ஜிதுன் நபவியிலிருந்து ~150 மீ",
+      "umrah.tiers[premium].inclusions": [
+        "இருவழி விமானம், விசா & காப்பீடு",
+        "தினமும் 3 வேளை தென்னிந்திய உணவு",
+        "மக்கா, மதீனா & பத்ர் ஸியாரத்",
+        "எங்கள் ஆலிமின் தினசரி பயான்",
+        "5 லி ஜம்ஜம் & பயணப் பை"
+      ],
+      "umrah.exclusions": [
+        "விருப்பத் தாயிஃப் ஸியாரத்",
+        "தனிப்பட்ட செலவுகள், ஷாப்பிங் மற்றும் ரூம் சர்வீஸ்",
+        "கூடுதல் லக்கேஜ்"
+      ],
+      "umrah.notes": [
+        "குறைந்தது 6 மாதம் செல்லுபடியாகும் பாஸ்போர்ட் மற்றும் வெள்ளை பின்னணியில் புகைப்படங்கள் தேவை.",
+        "ரவ்ழா நுழைவு சவூதி அதிகாரிகளால் முறைப்படுத்தப்படுகிறது; அனுமதி கிடைப்பதைப் பொறுத்தது.",
+        "ஹோட்டல், விமானம் மற்றும் இறுதி விலை உங்கள் எழுத்துப்பூர்வ கொட்டேஷனில் உறுதி செய்யப்படும்."
+      ],
+      "hajj.title": "ஹஜ் 2027",
+      "hajj.intro": "சென்னை மற்றும் கொச்சியிலிருந்து புறப்படும் மூன்று ஹஜ் 2027 பிரிவுகள் – மினா முதல் மதீனா வரை எங்கள் அறிஞர்களின் வழிகாட்டலுடன்.",
+      "hajj.note": "அறிவிக்கப்பட்ட ஹஜ் 2027 கட்டணங்கள்; வரிகள் தனி. இடங்கள் ஹஜ் ஒதுக்கீட்டைப் பொறுத்தது; முன்பதிவின் போது எழுத்துப்பூர்வமாக உறுதி செய்யப்படும்.",
+      "hajj.packages[hajj-deluxe].name": "டீலக்ஸ்",
+      "hajj.packages[hajj-deluxe].dates": "08 மே – 12 ஜூன் 2027",
+      "hajj.packages[hajj-deluxe].mina": "மண்டலம் 5 · பிரிவு C",
+      "hajj.packages[hajj-deluxe].priceNote": "+ வரிகள்",
+      "hajj.packages[hajj-deluxe].departure": "சென்னை & கொச்சி",
+      "hajj.packages[hajj-deluxe].features": [
+        "உறுதியான ஹஜ் விசா",
+        "ஏசி இருக்கை வசதி பேருந்து",
+        "பஃபே உணவு & சலவை",
+        "வழிகாட்டலுடன் ஸியாரத்"
+      ],
+      "hajj.packages[hajj-premium].name": "பிரீமியம்",
+      "hajj.packages[hajj-premium].dates": "20 ஏப் – 22 மே 2027",
+      "hajj.packages[hajj-premium].mina": "மண்டலம் 2 · பிரிவு A & B",
+      "hajj.packages[hajj-premium].priceNote": "+ வரிகள்",
+      "hajj.packages[hajj-premium].departure": "சென்னை & கொச்சி",
+      "hajj.packages[hajj-premium].features": [
+        "உறுதியான ஹஜ் விசா",
+        "ஏசி இருக்கை வசதி பேருந்து",
+        "பஃபே உணவு & சலவை",
+        "வழிகாட்டலுடன் ஸியாரத்"
+      ],
+      "hajj.packages[hajj-vip].name": "விஐபி",
+      "hajj.packages[hajj-vip].dates": "20 ஏப் – 22 மே 2027",
+      "hajj.packages[hajj-vip].mina": "மண்டலம் 2 · பிரிவு A & B",
+      "hajj.packages[hajj-vip].priceNote": "+ வரிகள்",
+      "hajj.packages[hajj-vip].departure": "சென்னை & கொச்சி",
+      "hajj.packages[hajj-vip].features": [
+        "உறுதியான ஹஜ் விசா",
+        "ஏசி இருக்கை வசதி பேருந்து",
+        "பஃபே உணவு & சலவை",
+        "வழிகாட்டலுடன் ஸியாரத்"
+      ],
+      "builder.disclaimer": "இது மதிப்பீடு மட்டுமே – இறுதி விலையை எங்கள் குழு எழுத்துப்பூர்வமாக உறுதி செய்யும்.",
+      "builder.months": [
+        "ஜனவரி 2027",
+        "பிப்ரவரி 2027",
+        "மார்ச் 2027",
+        "ஏப்ரல் 2027",
+        "அக்டோபர் 2027",
+        "நவம்பர் 2027",
+        "டிசம்பர் 2027"
+      ],
+      "builder.seasons[regular].name": "சாதாரண சீசன்",
+      "builder.seasons[regular].hint": "ஜனவரி – பிப்ரவரி, விடுமுறை அல்லாத காலம்",
+      "builder.seasons[holidays].name": "டிசம்பர் / பள்ளி விடுமுறை",
+      "builder.seasons[holidays].hint": "விமானக் கட்டணம் அதிகம்",
+      "builder.seasons[ramadan].name": "ரமலான் – கடைசி 10 நாட்கள்",
+      "builder.seasons[ramadan].hint": "உச்ச சீசன்",
+      "builder.seasons[off].name": "குறைந்த சீசன்",
+      "builder.seasons[off].hint": "குறைந்த கட்டணம்",
+      "builder.cities[chennai].name": "சென்னை",
+      "builder.cities[trichy].name": "திருச்சிராப்பள்ளி",
+      "builder.cities[coimbatore].name": "கோயம்புத்தூர்",
+      "builder.cities[madurai].name": "மதுரை",
+      "builder.cities[bengaluru].name": "பெங்களூரு",
+      "builder.cities[kochi].name": "கொச்சி",
+      "builder.cities[trivandrum].name": "திருவனந்தபுரம்",
+      "builder.cities[own].name": "சொந்த விமானம் (தரை சேவை மட்டும்)",
+      "builder.makkahHotels[economy].name": "எகானமி",
+      "builder.makkahHotels[economy].hotel": "Bessan Golden அல்லது அதற்கு இணையானது",
+      "builder.makkahHotels[economy].distance": "~600 மீ",
+      "builder.makkahHotels[deluxe].name": "டீலக்ஸ்",
+      "builder.makkahHotels[deluxe].hotel": "Diyafa Mubarak அல்லது அதற்கு இணையானது",
+      "builder.makkahHotels[deluxe].distance": "~300 மீ",
+      "builder.makkahHotels[premium].name": "பிரீமியம்",
+      "builder.makkahHotels[premium].hotel": "கிளாக் டவர் ஹோட்டல்கள்",
+      "builder.makkahHotels[premium].distance": "அருகிலேயே",
+      "builder.madinahHotels[standard].name": "ஸ்டாண்டர்ட்",
+      "builder.madinahHotels[standard].distance": "~150 மீ",
+      "builder.madinahHotels[premium].name": "பிரீமியம்",
+      "builder.madinahHotels[premium].hotel": "5-நட்சத்திர, ஹரமுக்கு அடுத்து",
+      "builder.madinahHotels[premium].distance": "அருகிலேயே",
+      "builder.vehicles[shared].name": "பகிர்வு பேருந்து",
+      "builder.vehicles[sedan].name": "செடான்",
+      "builder.vehicles[coaster].name": "கோஸ்டர்",
+      "builder.vehicles[train].name": "ஹரமைன் ரயில்",
+      "builder.legs[arrival].name": "ஜித்தா விமான நிலையம் → மக்கா",
+      "builder.legs[intercity].name": "மக்கா → மதீனா",
+      "builder.legs[return-madinah].name": "மதீனா ஹோட்டல் → மதீனா விமான நிலையம்",
+      "builder.legs[return-jeddah].name": "மதீனா ஹோட்டல் → ஜித்தா விமான நிலையம்",
+      "builder.ziyarah[makkah].name": "மக்கா ஸியாரத்",
+      "builder.ziyarah[makkah].desc": "அரை நாள் · தவ்ர், அரஃபா, மினா, ஹிரா, மஸ்ஜித் ஆயிஷா, ஜிஃரானா",
+      "builder.ziyarah[madinah].name": "மதீனா ஸியாரத்",
+      "builder.ziyarah[madinah].desc": "அரை நாள் · குபா, கிப்லதைன், உஹத், கந்தக், பேரீச்சை தோட்டம்",
+      "builder.ziyarah[taif].name": "தாயிஃப் ஸியாரத்",
+      "builder.ziyarah[taif].desc": "முழு நாள் · மலை நகருக்கு விருப்பப் பயணம்",
+      "builder.meals[none].name": "உணவு இல்லை",
+      "builder.meals[none].desc": "அறை மட்டும்",
+      "builder.meals[breakfast].name": "காலை உணவு",
+      "builder.meals[breakfast].desc": "ஹோட்டல் காலை உணவு",
+      "builder.meals[full].name": "3 வேளை தென்னிந்திய உணவு",
+      "builder.meals[full].desc": "தமிழ் சமையலர்கள் தயாரிக்கும் காலை, மதியம், இரவு உணவு",
+      "builder.extras[kit].name": "பயணப் பை",
+      "builder.extras[kit].desc": "பைகள், துஆ புத்தகம் மற்றும் 5 லி ஜம்ஜம்",
+      "builder.extras[laundry].name": "சலவை",
+      "builder.extras[laundry].desc": "முழு தங்கலுக்கும்",
+      "builder.extras[wc-airport].name": "விமான நிலைய சக்கர நாற்காலி உதவி",
+      "builder.extras[wc-airport].desc": "புறப்பாடு மற்றும் வருகை",
+      "builder.extras[wc-tawaf].name": "தவாஃப் & ஸஃயிக்கு சக்கர நாற்காலி & உதவியாளர்",
+      "builder.extras[wc-tawaf].desc": "ஒவ்வொரு உம்ராவுக்கும்",
+      "builder.extras[ihram].name": "இஹ்ராம் தொகுப்பு",
+      "builder.extras[ihram].desc": "பெல்ட்டுடன் இரண்டு துண்டுகள்",
+      "builder.extras[abaya].name": "அபாயா & மக்கனா",
+      "builder.extras[abaya].desc": "பெண் யாத்ரீகர்களுக்கு",
+      "builder.extras[rawdah].name": "ரவ்ழா அனுமதி உதவி",
+      "builder.extras[rawdah].desc": "நுஸுக் மூலம் முன்பதிவு உதவி",
+      "home.features[0].title": "ஆலிம்களின் வழிகாட்டல்",
+      "home.features[0].text": "ஒவ்வொரு குழுவுடனும் ஒரு இஸ்லாமிய அறிஞர் பயணிக்கிறார்; தினசரி பயான் மூலம் ஒவ்வொரு கிரியையும் புரிதலுடன் நிறைவேற்றப்படுகிறது.",
+      "home.features[1].title": "வீட்டுச் சுவை",
+      "home.features[1].text": "அனுபவமிக்க தமிழ் சமையலர்கள் வட மற்றும் தென்னிந்திய உணவுகளைத் தயாரிக்கின்றனர்; பயணத்திற்கு முன்பே மெனு பகிரப்படும்.",
+      "home.features[2].title": "ஹரமுக்கு அருகில் ஹோட்டல்கள்",
+      "home.features[2].text": "மக்கா, மதீனாவில் கவனமாகத் தேர்ந்தெடுத்த ஹோட்டல்கள் – வசதியான தங்குமிடம் முதல் கிளாக் டவர் அறைகள் வரை.",
+      "home.highlights[0].title": "முதியோருக்கு அக்கறை",
+      "home.highlights[0].text": "தவாஃப், ஸஃயிக்கு சக்கர நாற்காலி உதவி",
+      "home.highlights[1].title": "ஏசி பேருந்துகள்",
+      "home.highlights[1].text": "ஒவ்வொரு பயணத்திற்கும் ஸியாரத்திற்கும்",
+      "home.highlights[2].title": "களக் குழு",
+      "home.highlights[2].text": "மக்கா & மதீனாவில் அரபு பேசும் பணியாளர்கள்",
+      "home.highlights[3].title": "சிறப்பு வசதிகள்",
+      "home.highlights[3].text": "5 லி ஜம்ஜம், சலவை மற்றும் பயணப் பை",
+      "home.journey[0].title": "பயணத்திற்கு முன்",
+      "home.journey[0].text": "விசா, விமானம், ஆவணங்கள் அனைத்தையும் தயார் செய்து, உணவு மெனுவைப் பகிர்ந்து, புறப்படும் முன் ஒவ்வொரு கிரியையும் விளக்குகிறோம்.",
+      "home.journey[1].title": "புனித நகரங்களில்",
+      "home.journey[1].text": "எங்கள் ஆலிமும் களக் குழுவும் உங்கள் உம்ரா, மக்கா மதீனா ஸியாரத் மற்றும் ரவ்ழா வருகையில் வழிநடத்துகின்றனர்.",
+      "home.journey[2].title": "வீடு திரும்புதல்",
+      "home.journey[2].text": "5 லி ஜம்ஜம், மறக்க முடியாத நினைவுகளுடன் உங்களை வீட்டுக்கு அழைத்து வருகிறோம்; தரையிறங்கிய பின்னும் எங்கள் உதவி தொடரும்.",
+      "home.gallery[0].caption": "மஸ்ஜிதுல் ஹராமில் எங்கள் குழு",
+      "home.gallery[1].caption": "ஜபல் அந்நூரில் ஸியாரத்",
+      "home.gallery[2].caption": "உம்ரா குழு, மக்கா",
+      "home.gallery[3].caption": "ஸியாரத் பயணம்",
+      "home.gallery[4].caption": "புறப்பாட்டுக்கு முந்தைய விளக்கக் கூட்டம்",
+      "home.gallery[5].caption": "பேரீச்சை தோட்டம், மதீனா",
+      "home.gallery[6].caption": "மதீனாவில் ஸியாரத்",
+      "home.gallery[7].caption": "குழுப் புறப்பாடு",
+      "home.why.eyebrow": "ஏன் உம்ரா",
+      "home.why.title": "நம் வாழ்வில் உம்ராவின் முக்கியத்துவம்",
+      "home.why.intro": "உம்ரா இதயத்தின் பயணம் – கஃபாவின் முன் நின்று, பாவமன்னிப்புத் தேடி, புதுப்பிக்கப்பட்ட உள்ளத்துடன் வீடு திரும்பும் வாய்ப்பு. குர்ஆனும் சுன்னாவும் இதைப் பற்றி கூறுவது இதோ.",
+      "home.why.verseText": "“அல்லாஹ்வுக்காக ஹஜ்ஜையும் உம்ராவையும் முழுமையாக நிறைவேற்றுங்கள்.”",
+      "home.why.verseRef": "சூரா அல்-பகரா 2:196",
+      "home.why.reasons[call].title": "அல்லாஹ்வின் அழைப்புக்குப் பதில்",
+      "home.why.reasons[call].text": "உம்ரா ஒரு இபாதத்; அல்லாஹ்வுக்காக மட்டுமே அதை முழுமனதுடன் நிறைவேற்றுமாறு அவன் கட்டளையிடுகிறான்.",
+      "home.why.reasons[call].source": "குர்ஆன் 2:196",
+      "home.why.reasons[forgiveness].title": "பாவமன்னிப்பு",
+      "home.why.reasons[forgiveness].text": "நபி ﷺ அவர்கள் கூறினார்கள்: “ஒரு உம்ரா அடுத்த உம்ரா வரை இடையில் உள்ள பாவங்களுக்குப் பரிகாரமாகும்.”",
+      "home.why.reasons[forgiveness].source": "ஸஹீஹ் அல்-புகாரி 1773 · ஸஹீஹ் முஸ்லிம் 1349",
+      "home.why.reasons[poverty].title": "வறுமையையும் பாவங்களையும் நீக்கும்",
+      "home.why.reasons[poverty].text": "நபி ﷺ அவர்கள் கூறினார்கள்: “ஹஜ்ஜையும் உம்ராவையும் தொடர்ந்து செய்யுங்கள்; துருத்தி இரும்பின் அழுக்கை நீக்குவது போல் அவை வறுமையையும் பாவங்களையும் நீக்குகின்றன.”",
+      "home.why.reasons[poverty].source": "ஜாமிஉத் திர்மிதி 810",
+      "home.why.reasons[guests].title": "அல்லாஹ்வின் விருந்தினர்கள்",
+      "home.why.reasons[guests].text": "ஹஜ், உம்ரா செய்பவர்கள் அல்லாஹ்வின் விருந்தினர்கள்: “அவன் அழைத்தான், அவர்கள் பதிலளித்தனர்; அவர்கள் அவனிடம் கேட்டனர், அவன் வழங்கினான்.”",
+      "home.why.reasons[guests].source": "சுனன் இப்னு மாஜா 2893",
+      "home.why.reasons[haram].title": "ஹரமில் தொழுகை",
+      "home.why.reasons[haram].text": "மஸ்ஜிதுல் ஹராமில் ஒரு தொழுகை மற்ற இடங்களில் ஒரு லட்சம் தொழுகைகளை விடச் சிறந்தது – உம்ராவில் இரவு பகலாக அங்கு தொழும் வாய்ப்பு கிடைக்கிறது.",
+      "home.why.reasons[haram].source": "சுனன் இப்னு மாஜா 1406",
+      "home.why.reasons[ramadan].title": "ரமலானில் உம்ரா",
+      "home.why.reasons[ramadan].text": "ரமலானில் செய்யப்படும் உம்ரா நன்மையில் ஹஜ்ஜுக்குச் சமம் என நபி ﷺ அவர்கள் கூறினார்கள்.",
+      "home.why.reasons[ramadan].source": "ஸஹீஹ் அல்-புகாரி 1782 · ஸஹீஹ் முஸ்லிம் 1256",
+      "home.why.note": "மேலும் படிக்க ஆதாரங்கள் தரப்பட்டுள்ளன. உம்ராவின் சட்டங்கள் குறித்து எங்கள் ஆலிமை அணுகவும்.",
+      "home.videos.eyebrow": "பார்த்து சிந்தியுங்கள்",
+      "home.videos.title": "நான் ஏன் உம்ரா செய்ய வேண்டும்?",
+      "home.videos.intro": "இரண்டு சிறு வீடியோக்கள் – சகோதரர்களுக்கு ஒன்று, சகோதரிகளுக்கு ஒன்று – உம்ரா ஏன் முக்கியம், அதற்கு எப்படித் தயாராவது என்பது பற்றி.",
+      "home.videos.items[brothers].label": "சகோதரர்களுக்கு",
+      "home.videos.items[brothers].title": "உம்ரா – இதயத்தின் பயணம்",
+      "home.videos.items[brothers].text": "உம்ரா ஏன் முக்கியம், பயணத்திற்கு முன் எப்படித் தயாராவது.",
+      "home.videos.items[sisters].label": "சகோதரிகளுக்கு",
+      "home.videos.items[sisters].title": "சகோதரிகளுக்கான உம்ரா",
+      "home.videos.items[sisters].text": "உம்ராவுக்கு முன் ஒவ்வொரு சகோதரியும் அறிய வேண்டியவை – தயாரிப்பு, இஹ்ராம் மற்றும் கிரியைகள்.",
+      "about.title": "யாத்ரீகர்களுக்கு உண்மையான வழிகாட்டல்",
+      "about.story": [
+        "AR-ரஹ்மான் ஹஜ் சர்வீசஸ் (பி) லிட். குடும்பங்களுக்கும் குழுக்களுக்கும் ஹஜ், உம்ரா மற்றும் ஸியாரத் பயணங்களை ஏற்பாடு செய்கிறது. 1993 முதல் எங்கள் குழு யாத்ரீகர்களை மக்கா, மதீனா புனித நகரங்களுக்கு அழைத்துச் செல்கிறது.",
+        "எங்கள் நிறுவனம் அல்லாஹ்வின் அழகிய பெயர்களில் ஒன்றான அர்-ரஹ்மான் – அளவற்ற அருளாளன் – என்ற பெயரைக் கொண்டுள்ளது. விசா, விமானம், ஹோட்டல், உணவு, போக்குவரத்து, வழிகாட்டலுடன் ஸியாரத் என அனைத்தையும் நாங்கள் கவனித்துக்கொள்கிறோம்; ஒவ்வொரு குழுவுடனும் இஸ்லாமிய அறிஞர்கள் பயணிக்கின்றனர்."
+      ],
+      "about.founder.role": "நிறுவனர் & இஸ்லாமிய அறிஞர்",
+      "about.services[0].title": "ஹஜ், உம்ரா & ஸியாரத்",
+      "about.services[0].text": "எல்லா பட்ஜெட்டிலும் குழு மற்றும் குடும்ப பேக்கேஜ்கள்.",
+      "about.services[1].title": "விமான டிக்கெட்",
+      "about.services[1].text": "உள்நாட்டு மற்றும் வெளிநாட்டு டிக்கெட்டுகள்.",
+      "about.services[2].title": "சுற்றுலா பயணங்கள்",
+      "about.services[2].text": "வெளிநாடுகளுக்கு முஸ்லிம் நட்பு சுற்றுலாக்கள்.",
+      "about.services[3].title": "சவூதி வகாலா ஸ்டாம்பிங்",
+      "about.services[3].text": "மருத்துவ மற்றும் விசா ஸ்டாம்பிங்.",
+      "about.services[4].title": "விசா உதவி",
+      "about.services[4].text": "செயலாக்கம், ஸ்டாம்பிங் மற்றும் விசிட் விசா.",
+      "about.services[5].title": "பாஸ்போர்ட் உதவி",
+      "about.services[5].text": "புதிய பாஸ்போர்ட், புதுப்பித்தல் மற்றும் திருத்தங்கள்.",
+      "faqs[0].q": "உம்ராவை எவ்வளவு முன்பே முன்பதிவு செய்ய வேண்டும்?",
+      "faqs[0].a": "விசா, விமானம், ஹோட்டல் ஆகியவற்றை சிரமமின்றி உறுதி செய்ய, நீங்கள் விரும்பும் பேட்சுக்கு 6–8 வாரங்களுக்கு முன்பே முன்பதிவு செய்ய பரிந்துரைக்கிறோம்.",
+      "faqs[1].q": "ஹோட்டல், போக்குவரத்து, ஸியாரத்தை நான் தனிப்பயனாக்கலாமா?",
+      "faqs[1].a": "ஆம். பேக்கேஜ் பில்டரில் விமானம், ஹோட்டல், வாகனம், ஸியாரத்தைத் தேர்ந்தெடுத்து உடனே மதிப்பீட்டைப் பாருங்கள். இறுதி விலையை எங்கள் குழு உறுதி செய்யும்.",
+      "faqs[2].q": "முதிய யாத்ரீகர்களுக்கு உதவுகிறீர்களா?",
+      "faqs[2].a": "ஆம் – தவாஃப், ஸஃயிக்கு சக்கர நாற்காலி உதவி, விமான நிலைய உதவி, தனி வாகனங்கள் அனைத்தும் ஏற்பாடு செய்யலாம்.",
+      "faqs[3].q": "எனக்கு என்ன ஆவணங்கள் தேவை?",
+      "faqs[3].a": "குறைந்தது ஆறு மாதம் செல்லுபடியாகும் பாஸ்போர்ட், வெள்ளை பின்னணியில் சமீபத்திய புகைப்படங்கள் மற்றும் அடையாளச் சான்று. மற்றவற்றில் எங்கள் குழு வழிகாட்டும்."
+    },
+    "hi": {
+      "settings.hours": "सोमवार – शनिवार, सुबह 10:00 – शाम 7:00",
+      "settings.address": "नं. 245, अंगप्पा नायकन स्ट्रीट, ईदगाह मस्जिद के सामने, मन्नड़ी, चेन्नई – 600001",
+      "settings.announcement.text": "हज 2027 के लिए पंजीकरण शुरू – हर श्रेणी में सीमित सीटें।",
+      "settings.announcement.linkText": "हज पैकेज देखें",
+      "settings.hero.eyebrow": "हज · उमरा · ज़ियारत — 1993 से",
+      "settings.hero.title": "आपकी पवित्र यात्रा,",
+      "settings.hero.titleAccent": "हमारी पूरी देखभाल के साथ।",
+      "settings.hero.text": "वीज़ा से लेकर आख़िरी तवाफ़ तक – फ़्लाइट, हरम के पास होटल, घर जैसा खाना और इस्लामी विद्वानों का मार्गदर्शन – हर बात का ध्यान हम रखते हैं, ताकि आपका दिल सिर्फ़ इबादत में लगा रहे।",
+      "settings.stats[0].label": "सेवा की शुरुआत",
+      "settings.stats[1].label": "वर्षों का अनुभव",
+      "settings.stats[2].label": "यात्रियों का मार्गदर्शन",
+      "settings.stats[3].label": "भारत भर में कार्यालय",
+      "settings.branches[0].name": "चेन्नई (मुख्य कार्यालय)",
+      "settings.branches[1].name": "अरंतांगी",
+      "settings.branches[2].name": "कोयंबटूर",
+      "settings.branches[3].name": "मुंबई",
+      "settings.branches[4].name": "नई दिल्ली",
+      "umrah.title": "उमरा पैकेज",
+      "umrah.intro": "पवित्र शहरों में चौदह दिन – फ़्लाइट, वीज़ा, हरम के पास होटल, घर जैसा खाना और गाइड के साथ ज़ियारत – सब कुछ हमारी ओर से।",
+      "umrah.departure": "चेन्नई",
+      "umrah.batches": [
+        "जनवरी 2027",
+        "फ़रवरी 2027"
+      ],
+      "umrah.tiers[economy].name": "इकॉनमी",
+      "umrah.tiers[economy].tagline": "हर ज़रूरी चीज़, सोच-समझकर व्यवस्थित।",
+      "umrah.tiers[economy].makkahDistance": "हरम से ~600 मी",
+      "umrah.tiers[economy].madinahDistance": "मस्जिद-ए-नबवी से ~150 मी",
+      "umrah.tiers[economy].inclusions": [
+        "आने-जाने की फ़्लाइट, वीज़ा और बीमा",
+        "रोज़ 3 वक़्त दक्षिण भारतीय खाना",
+        "मक्का, मदीना और बद्र की ज़ियारत",
+        "हमारे आलिम का रोज़ाना बयान",
+        "5 ली. ज़मज़म और ट्रैवल किट"
+      ],
+      "umrah.tiers[deluxe].name": "डीलक्स",
+      "umrah.tiers[deluxe].tagline": "हरम के और क़रीब, परिवारों के लिए ज़्यादा आराम।",
+      "umrah.tiers[deluxe].makkahDistance": "हरम से ~300 मी",
+      "umrah.tiers[deluxe].madinahDistance": "मस्जिद-ए-नबवी से ~150 मी",
+      "umrah.tiers[deluxe].inclusions": [
+        "आने-जाने की फ़्लाइट, वीज़ा और बीमा",
+        "रोज़ 3 वक़्त दक्षिण भारतीय खाना",
+        "मक्का, मदीना और बद्र की ज़ियारत",
+        "हमारे आलिम का रोज़ाना बयान",
+        "5 ली. ज़मज़म और ट्रैवल किट"
+      ],
+      "umrah.tiers[premium].name": "प्रीमियम",
+      "umrah.tiers[premium].tagline": "क्लॉक टावर होटलों में – हरम से बस कुछ क़दम।",
+      "umrah.tiers[premium].makkahDistance": "हरम के बिल्कुल पास",
+      "umrah.tiers[premium].madinahDistance": "मस्जिद-ए-नबवी से ~150 मी",
+      "umrah.tiers[premium].inclusions": [
+        "आने-जाने की फ़्लाइट, वीज़ा और बीमा",
+        "रोज़ 3 वक़्त दक्षिण भारतीय खाना",
+        "मक्का, मदीना और बद्र की ज़ियारत",
+        "हमारे आलिम का रोज़ाना बयान",
+        "5 ली. ज़मज़म और ट्रैवल किट"
+      ],
+      "umrah.exclusions": [
+        "वैकल्पिक ताइफ़ ज़ियारत",
+        "निजी ख़र्च, ख़रीदारी और रूम सर्विस",
+        "अतिरिक्त सामान"
+      ],
+      "umrah.notes": [
+        "कम से कम 6 महीने वैध पासपोर्ट और सफ़ेद पृष्ठभूमि वाली फ़ोटो ज़रूरी है।",
+        "रौज़ा में प्रवेश सऊदी अधिकारियों द्वारा नियंत्रित है और परमिट मिलने पर निर्भर करता है।",
+        "होटल, फ़्लाइट और अंतिम क़ीमत आपके लिखित कोटेशन में पक्की की जाती है।"
+      ],
+      "hajj.title": "हज 2027",
+      "hajj.intro": "चेन्नई और कोचीन से रवाना होने वाली हज 2027 की तीन श्रेणियाँ – मिना से मदीना तक हमारे उलेमा के मार्गदर्शन में।",
+      "hajj.note": "किराया हज 2027 के लिए घोषित दरों के अनुसार है, टैक्स अलग। सीटें हज कोटा पर निर्भर हैं और बुकिंग के समय लिखित रूप में पक्की की जाती हैं।",
+      "hajj.packages[hajj-deluxe].name": "डीलक्स",
+      "hajj.packages[hajj-deluxe].dates": "08 मई – 12 जून 2027",
+      "hajj.packages[hajj-deluxe].mina": "ज़ोन 5 · श्रेणी C",
+      "hajj.packages[hajj-deluxe].priceNote": "+ टैक्स",
+      "hajj.packages[hajj-deluxe].departure": "चेन्नई और कोचीन",
+      "hajj.packages[hajj-deluxe].features": [
+        "पक्का हज वीज़ा",
+        "एसी सीट-दर-सीट बस",
+        "बुफ़े खाना और लॉन्ड्री",
+        "गाइड के साथ ज़ियारत"
+      ],
+      "hajj.packages[hajj-premium].name": "प्रीमियम",
+      "hajj.packages[hajj-premium].dates": "20 अप्रैल – 22 मई 2027",
+      "hajj.packages[hajj-premium].mina": "ज़ोन 2 · श्रेणी A और B",
+      "hajj.packages[hajj-premium].priceNote": "+ टैक्स",
+      "hajj.packages[hajj-premium].departure": "चेन्नई और कोचीन",
+      "hajj.packages[hajj-premium].features": [
+        "पक्का हज वीज़ा",
+        "एसी सीट-दर-सीट बस",
+        "बुफ़े खाना और लॉन्ड्री",
+        "गाइड के साथ ज़ियारत"
+      ],
+      "hajj.packages[hajj-vip].name": "वीआईपी",
+      "hajj.packages[hajj-vip].dates": "20 अप्रैल – 22 मई 2027",
+      "hajj.packages[hajj-vip].mina": "ज़ोन 2 · श्रेणी A और B",
+      "hajj.packages[hajj-vip].priceNote": "+ टैक्स",
+      "hajj.packages[hajj-vip].departure": "चेन्नई और कोचीन",
+      "hajj.packages[hajj-vip].features": [
+        "पक्का हज वीज़ा",
+        "एसी सीट-दर-सीट बस",
+        "बुफ़े खाना और लॉन्ड्री",
+        "गाइड के साथ ज़ियारत"
+      ],
+      "builder.disclaimer": "यह केवल अनुमान है – अंतिम क़ीमत हमारी टीम लिखित रूप में पक्की करेगी।",
+      "builder.months": [
+        "जनवरी 2027",
+        "फ़रवरी 2027",
+        "मार्च 2027",
+        "अप्रैल 2027",
+        "अक्टूबर 2027",
+        "नवंबर 2027",
+        "दिसंबर 2027"
+      ],
+      "builder.seasons[regular].name": "सामान्य सीज़न",
+      "builder.seasons[regular].hint": "जनवरी – फ़रवरी, छुट्टियों के अलावा",
+      "builder.seasons[holidays].name": "दिसंबर / स्कूल की छुट्टियाँ",
+      "builder.seasons[holidays].hint": "फ़्लाइट महँगी होती है",
+      "builder.seasons[ramadan].name": "रमज़ान – आख़िरी 10 दिन",
+      "builder.seasons[ramadan].hint": "पीक सीज़न",
+      "builder.seasons[off].name": "ऑफ़-सीज़न",
+      "builder.seasons[off].hint": "कम दरें",
+      "builder.cities[chennai].name": "चेन्नई",
+      "builder.cities[trichy].name": "तिरुचिरापल्ली",
+      "builder.cities[coimbatore].name": "कोयंबटूर",
+      "builder.cities[madurai].name": "मदुरै",
+      "builder.cities[bengaluru].name": "बेंगलुरु",
+      "builder.cities[kochi].name": "कोच्चि",
+      "builder.cities[trivandrum].name": "तिरुवनंतपुरम",
+      "builder.cities[own].name": "अपनी फ़्लाइट (केवल ज़मीनी सेवा)",
+      "builder.makkahHotels[economy].name": "इकॉनमी",
+      "builder.makkahHotels[economy].hotel": "Bessan Golden या समान",
+      "builder.makkahHotels[economy].distance": "~600 मी",
+      "builder.makkahHotels[deluxe].name": "डीलक्स",
+      "builder.makkahHotels[deluxe].hotel": "Diyafa Mubarak या समान",
+      "builder.makkahHotels[deluxe].distance": "~300 मी",
+      "builder.makkahHotels[premium].name": "प्रीमियम",
+      "builder.makkahHotels[premium].hotel": "क्लॉक टावर होटल",
+      "builder.makkahHotels[premium].distance": "बिल्कुल पास",
+      "builder.madinahHotels[standard].name": "स्टैंडर्ड",
+      "builder.madinahHotels[standard].distance": "~150 मी",
+      "builder.madinahHotels[premium].name": "प्रीमियम",
+      "builder.madinahHotels[premium].hotel": "5-स्टार, हरम के बग़ल में",
+      "builder.madinahHotels[premium].distance": "बिल्कुल पास",
+      "builder.vehicles[shared].name": "शेयर्ड बस",
+      "builder.vehicles[sedan].name": "सेडान",
+      "builder.vehicles[coaster].name": "कोस्टर",
+      "builder.vehicles[train].name": "हरमैन ट्रेन",
+      "builder.legs[arrival].name": "जेद्दा एयरपोर्ट → मक्का",
+      "builder.legs[intercity].name": "मक्का → मदीना",
+      "builder.legs[return-madinah].name": "मदीना होटल → मदीना एयरपोर्ट",
+      "builder.legs[return-jeddah].name": "मदीना होटल → जेद्दा एयरपोर्ट",
+      "builder.ziyarah[makkah].name": "मक्का ज़ियारत",
+      "builder.ziyarah[makkah].desc": "आधा दिन · सौर, अरफ़ात, मिना, हिरा, मस्जिद आयशा, जिअराना",
+      "builder.ziyarah[madinah].name": "मदीना ज़ियारत",
+      "builder.ziyarah[madinah].desc": "आधा दिन · क़ुबा, क़िब्लतैन, उहुद, ख़ंदक़, खजूर का बाग़",
+      "builder.ziyarah[taif].name": "ताइफ़ ज़ियारत",
+      "builder.ziyarah[taif].desc": "पूरा दिन · पहाड़ी शहर की वैकल्पिक सैर",
+      "builder.meals[none].name": "खाना नहीं",
+      "builder.meals[none].desc": "सिर्फ़ कमरा",
+      "builder.meals[breakfast].name": "नाश्ता",
+      "builder.meals[breakfast].desc": "होटल का नाश्ता",
+      "builder.meals[full].name": "3 वक़्त दक्षिण भारतीय खाना",
+      "builder.meals[full].desc": "तमिल रसोइयों द्वारा नाश्ता, दोपहर और रात का खाना",
+      "builder.extras[kit].name": "ट्रैवल किट",
+      "builder.extras[kit].desc": "बैग, दुआ की किताब और 5 ली. ज़मज़म",
+      "builder.extras[laundry].name": "लॉन्ड्री",
+      "builder.extras[laundry].desc": "पूरे प्रवास के लिए",
+      "builder.extras[wc-airport].name": "एयरपोर्ट पर व्हीलचेयर सहायता",
+      "builder.extras[wc-airport].desc": "रवानगी और आगमन",
+      "builder.extras[wc-tawaf].name": "तवाफ़ और सई के लिए व्हीलचेयर और सहायक",
+      "builder.extras[wc-tawaf].desc": "हर उमरा के लिए",
+      "builder.extras[ihram].name": "एहराम किट",
+      "builder.extras[ihram].desc": "बेल्ट के साथ दो चादरें",
+      "builder.extras[abaya].name": "अबाया और मकना",
+      "builder.extras[abaya].desc": "महिला यात्रियों के लिए",
+      "builder.extras[rawdah].name": "रौज़ा परमिट सहायता",
+      "builder.extras[rawdah].desc": "नुसुक के ज़रिए बुकिंग में मदद",
+      "home.features[0].title": "आलिमों का मार्गदर्शन",
+      "home.features[0].text": "हर ग्रुप के साथ एक इस्लामी विद्वान रहते हैं और रोज़ाना बयान होता है, ताकि हर अरकान समझ के साथ अदा हो।",
+      "home.features[1].title": "घर जैसा स्वाद",
+      "home.features[1].text": "अनुभवी तमिल रसोइये उत्तर और दक्षिण भारतीय खाना बनाते हैं; मेन्यू यात्रा से पहले ही बता दिया जाता है।",
+      "home.features[2].title": "हरम के पास होटल",
+      "home.features[2].text": "मक्का और मदीना में सोच-समझकर चुने गए होटल – आरामदायक ठहराव से लेकर क्लॉक टावर के कमरों तक।",
+      "home.highlights[0].title": "बुज़ुर्गों की देखभाल",
+      "home.highlights[0].text": "तवाफ़ और सई के लिए व्हीलचेयर सहायता",
+      "home.highlights[1].title": "एसी कोच",
+      "home.highlights[1].text": "हर ट्रांसफ़र और ज़ियारत के लिए",
+      "home.highlights[2].title": "ज़मीनी टीम",
+      "home.highlights[2].text": "मक्का और मदीना में अरबी बोलने वाला स्टाफ़",
+      "home.highlights[3].title": "ख़ास सुविधाएँ",
+      "home.highlights[3].text": "5 ली. ज़मज़म, लॉन्ड्री और ट्रैवल किट",
+      "home.journey[0].title": "यात्रा से पहले",
+      "home.journey[0].text": "हम आपका वीज़ा, फ़्लाइट और दस्तावेज़ तैयार करते हैं, खाने का मेन्यू बताते हैं और रवानगी से पहले हर अरकान समझाते हैं।",
+      "home.journey[1].title": "पवित्र शहरों में",
+      "home.journey[1].text": "हमारे आलिम और ज़मीनी टीम आपके उमरा, मक्का-मदीना की ज़ियारत और रौज़ा की हाज़िरी में साथ रहते हैं।",
+      "home.journey[2].title": "घर वापसी",
+      "home.journey[2].text": "5 ली. ज़मज़म और यादगार लम्हों के साथ हम आपको घर लाते हैं – लौटने के बाद भी हमारा साथ बना रहता है।",
+      "home.gallery[0].caption": "मस्जिद अल-हराम में हमारा ग्रुप",
+      "home.gallery[1].caption": "जबल अन-नूर पर ज़ियारत",
+      "home.gallery[2].caption": "उमरा ग्रुप, मक्का",
+      "home.gallery[3].caption": "ज़ियारत टूर",
+      "home.gallery[4].caption": "रवानगी से पहले की ब्रीफ़िंग",
+      "home.gallery[5].caption": "खजूर का बाग़, मदीना",
+      "home.gallery[6].caption": "मदीना में ज़ियारत",
+      "home.gallery[7].caption": "ग्रुप रवानगी",
+      "home.why.eyebrow": "उमरा क्यों",
+      "home.why.title": "हमारी ज़िंदगी में उमरा की अहमियत",
+      "home.why.intro": "उमरा दिल का सफ़र है – काबा के सामने खड़े होने, माफ़ी माँगने और नए दिल के साथ घर लौटने का मौक़ा। क़ुरआन और सुन्नत इसके बारे में क्या कहते हैं, यह देखिए।",
+      "home.why.verseText": "“और अल्लाह के लिए हज और उमरा पूरा करो।”",
+      "home.why.verseRef": "सूरह अल-बक़रा 2:196",
+      "home.why.reasons[call].title": "अल्लाह की पुकार का जवाब",
+      "home.why.reasons[call].text": "उमरा एक इबादत है जिसे सिर्फ़ अल्लाह की रज़ा के लिए पूरे इख़लास से अदा करने का हुक्म है।",
+      "home.why.reasons[call].source": "क़ुरआन 2:196",
+      "home.why.reasons[forgiveness].title": "गुनाहों की माफ़ी",
+      "home.why.reasons[forgiveness].text": "नबी ﷺ ने फ़रमाया: “एक उमरा दूसरे उमरा तक, दोनों के बीच के गुनाहों का कफ़्फ़ारा है।”",
+      "home.why.reasons[forgiveness].source": "सहीह बुख़ारी 1773 · सहीह मुस्लिम 1349",
+      "home.why.reasons[poverty].title": "ग़रीबी और गुनाह दूर करता है",
+      "home.why.reasons[poverty].text": "नबी ﷺ ने फ़रमाया: “हज और उमरा एक के बाद एक करो, क्योंकि ये ग़रीबी और गुनाहों को ऐसे दूर करते हैं जैसे भट्टी लोहे के मैल को दूर करती है।”",
+      "home.why.reasons[poverty].source": "जामे तिर्मिज़ी 810",
+      "home.why.reasons[guests].title": "अल्लाह के मेहमान",
+      "home.why.reasons[guests].text": "हज और उमरा करने वाले अल्लाह के मेहमान हैं: “उसने उन्हें बुलाया, उन्होंने जवाब दिया; उन्होंने उससे माँगा और उसने उन्हें दिया।”",
+      "home.why.reasons[guests].source": "सुनन इब्न माजा 2893",
+      "home.why.reasons[haram].title": "हरम में नमाज़",
+      "home.why.reasons[haram].text": "मस्जिद अल-हराम में एक नमाज़ दूसरी जगहों की एक लाख नमाज़ों से बेहतर है – और उमरा में आपको वहाँ दिन-रात नमाज़ पढ़ने का मौक़ा मिलता है।",
+      "home.why.reasons[haram].source": "सुनन इब्न माजा 1406",
+      "home.why.reasons[ramadan].title": "रमज़ान में उमरा",
+      "home.why.reasons[ramadan].text": "नबी ﷺ ने फ़रमाया कि रमज़ान में किया गया उमरा सवाब में हज के बराबर है।",
+      "home.why.reasons[ramadan].source": "सहीह बुख़ारी 1782 · सहीह मुस्लिम 1256",
+      "home.why.note": "आगे पढ़ने के लिए हवाले दिए गए हैं। उमरा के मसाइल के लिए हमारे आलिम से राब्ता करें।",
+      "home.videos.eyebrow": "देखें और सोचें",
+      "home.videos.title": "मुझे उमरा क्यों करना चाहिए?",
+      "home.videos.intro": "दो छोटे वीडियो – एक भाइयों के लिए, एक बहनों के लिए – उमरा क्यों ज़रूरी है और इसकी तैयारी कैसे करें।",
+      "home.videos.items[brothers].label": "भाइयों के लिए",
+      "home.videos.items[brothers].title": "उमरा – दिल का सफ़र",
+      "home.videos.items[brothers].text": "उमरा क्यों ज़रूरी है और सफ़र से पहले तैयारी कैसे करें।",
+      "home.videos.items[sisters].label": "बहनों के लिए",
+      "home.videos.items[sisters].title": "बहनों के लिए उमरा",
+      "home.videos.items[sisters].text": "उमरा से पहले हर बहन को क्या जानना चाहिए – तैयारी, एहराम और अरकान।",
+      "about.title": "पूरी ईमानदारी से यात्रियों का मार्गदर्शन",
+      "about.mottoEnglish": "पवित्र यात्रा सबके लिए आसान हो।",
+      "about.story": [
+        "एआर-रहमान हज सर्विसेज़ (प्रा.) लि. परिवारों और ग्रुप्स के लिए हज, उमरा और ज़ियारत की यात्राएँ आयोजित करती है। 1993 से हमारी टीम यात्रियों को मक्का और मदीना के पवित्र शहरों तक ले जा रही है।",
+        "हमारी कंपनी अल्लाह के ख़ूबसूरत नामों में से एक – अर-रहमान, सबसे ज़्यादा मेहरबान – का नाम रखती है। वीज़ा, फ़्लाइट, होटल, खाना, ट्रांसपोर्ट और गाइड के साथ ज़ियारत – सब हम संभालते हैं, और हर ग्रुप के साथ इस्लामी विद्वान सफ़र करते हैं।"
+      ],
+      "about.founder.role": "संस्थापक और इस्लामी विद्वान",
+      "about.services[0].title": "हज, उमरा और ज़ियारत",
+      "about.services[0].text": "हर बजट में ग्रुप और फ़ैमिली पैकेज।",
+      "about.services[1].title": "एयरलाइन टिकट",
+      "about.services[1].text": "घरेलू और अंतरराष्ट्रीय टिकट।",
+      "about.services[2].title": "हॉलिडे टूर",
+      "about.services[2].text": "विदेश में मुस्लिम-फ़्रेंडली टूर।",
+      "about.services[3].title": "सऊदी वकाला स्टैम्पिंग",
+      "about.services[3].text": "मेडिकल और वीज़ा स्टैम्पिंग।",
+      "about.services[4].title": "वीज़ा सहायता",
+      "about.services[4].text": "प्रोसेसिंग, स्टैम्पिंग और विज़िट वीज़ा।",
+      "about.services[5].title": "पासपोर्ट सहायता",
+      "about.services[5].text": "नया पासपोर्ट, नवीनीकरण और सुधार।",
+      "faqs[0].q": "उमरा की बुकिंग कितने पहले करनी चाहिए?",
+      "faqs[0].a": "हम आपके पसंदीदा बैच से 6–8 हफ़्ते पहले बुकिंग की सलाह देते हैं, ताकि वीज़ा, फ़्लाइट और होटल आराम से पक्के हो सकें।",
+      "faqs[1].q": "क्या मैं होटल, ट्रांसपोर्ट और ज़ियारत अपनी पसंद से चुन सकता हूँ?",
+      "faqs[1].a": "हाँ। पैकेज बिल्डर में अपनी फ़्लाइट, होटल, गाड़ी और ज़ियारत चुनें और तुरंत अनुमान देखें। अंतिम क़ीमत हमारी टीम पक्की करती है।",
+      "faqs[2].q": "क्या आप बुज़ुर्ग यात्रियों की मदद करते हैं?",
+      "faqs[2].a": "हाँ – तवाफ़ और सई के लिए व्हीलचेयर, एयरपोर्ट पर सहायता और निजी गाड़ियाँ – सब इंतज़ाम किया जा सकता है।",
+      "faqs[3].q": "मुझे कौन-से दस्तावेज़ चाहिए?",
+      "faqs[3].a": "कम से कम छह महीने वैध पासपोर्ट, सफ़ेद पृष्ठभूमि वाली हाल की फ़ोटो और पहचान पत्र। बाक़ी में हमारी टीम मदद करेगी।"
+    }
+  }
+}
